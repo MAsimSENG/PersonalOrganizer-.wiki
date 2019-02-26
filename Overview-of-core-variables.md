@@ -1,13 +1,13 @@
 Welcome to the PersonalOrganizer- wiki!
 
 # Overview of the program 
+### We will skip the styling variables as they are not fundamental to the functionality of the program.
 
 
 ## Variables:
 
 1. listArray --> It is a an of strings. Each index is the string value for the respective list item. 
 
-We will skip the styling variables as they are not fundamental to the functionality of the program.
  
 2.  The form variable holds the html div element that contains the form and button responsible for the add new list item functionality. 
 
